@@ -1,0 +1,22 @@
+# data are never committed: licensed E-DAIC files, DASS-42 raw data and derived respondent-level files
+data/*
+!data/README.md
+reference_results/**/deep_tasks/
+results/
+results_*/
+__pycache__/
+*.pyc
+paper/**/*.aux
+paper/**/*.log
+paper/**/*.out
+paper/**/*.blg
+paper/**/*.synctex.gz
+.ipynb_checkpoints/
+outputs/
+
+# manuscript sources and drafts are not distributed
+paper/**/manuscript*
+paper/**/part_*.tex
+paper/**/main.tex
+paper/jbhi/
+*.docx
