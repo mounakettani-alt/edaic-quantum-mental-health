@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Quantum kernels with a fixed reference set (Nystr\"{o}m approximation, $m=2{,}000$ landmarks from the SMOTE-balanced training fold) and the matched classical RBF control. Columns 3--5: $n=5{,}000$, exact kernel AUC, Nystr\"{o}m AUC and test-prediction agreement on identical folds. Columns 6--9: full pool ($n=21{,}881$, 5 folds). Last column: Holm-significant paired differences of the quantum kernel at $n=21{,}881$ against the Nystr\"{o}m RBF and LR (F1, AUC, BAcc).}\label{tab:qdllcny}
+\begin{tabular}{llccccccc@{\hspace{4pt}}>{\raggedright\arraybackslash}p{3.4cm}}\toprule
+ & & \multicolumn{3}{c}{$n=5{,}000$} & \multicolumn{4}{c}{$n=21{,}881$} & \\\cmidrule(lr){3-5}\cmidrule(lr){6-9}
+Target & Kernel & AUC exact & AUC Nys. & Agree & AUC & F1 & BAcc & Fit s & Significant vs classical ($n=21{,}881$)\\\midrule
+Depression & QSVC-ZZ & 0.890 & 0.890 & 1.000 & 0.880 & 0.850 & 0.807 & 328.9 & F1 vs LR $+0.008$; AUC vs SVM-RBF $+0.004$; AUC vs LR $-0.010$ \\
+Depression & QSVC-Z & 0.898 & 0.898 & 0.998 & 0.888 & 0.845 & 0.810 & 108.7 & F1 vs SVM-RBF $-0.005$; F1 vs LR $+0.003$; AUC vs SVM-RBF $+0.012$ \\
+Depression & HYB-KER & 0.892 & 0.892 & 1.000 & 0.882 & 0.849 & 0.805 & 331.4 & F1 vs LR $+0.008$; AUC vs SVM-RBF $+0.006$; AUC vs LR $-0.008$ \\
+Depression & SVM-RBF & 0.888 & 0.889 & 0.999 & 0.875 & 0.849 & 0.810 & 11.2 & -- \\
+\midrule
+Anxiety & QSVC-ZZ & 0.899 & 0.899 & 1.000 & 0.900 & 0.862 & 0.825 & 331.6 & AUC vs SVM-RBF $-0.015$; AUC vs LR $-0.013$ \\
+Anxiety & QSVC-Z & 0.912 & 0.912 & 1.000 & 0.916 & 0.866 & 0.828 & 119.8 & AUC vs LR $+0.002$ \\
+Anxiety & HYB-KER & 0.898 & 0.902 & 0.969 & 0.906 & 0.861 & 0.823 & 376.6 & AUC vs SVM-RBF $-0.009$; AUC vs LR $-0.007$ \\
+Anxiety & SVM-RBF & 0.913 & 0.913 & 0.999 & 0.915 & 0.861 & 0.828 & 6.9 & -- \\
+\bottomrule\end{tabular}\end{table}

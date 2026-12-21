@@ -1,0 +1,29 @@
+\begin{tabular}{lllccccc}
+\toprule
+Target & $k$ & Comparison (A vs B) & $\Delta$F1 & $p_{\text{corr}}$ & $p_{\text{Holm}}$ & $p_{\text{Wilcoxon}}$ & A/B wins\\
+\midrule
+Depression & 4 & QSVC-ZZ vs SVM-RBF & $-$.018 & .410 & 1.000 & .024 & 6/14\\
+ & 4 & QSVC-ZZ vs LR & $-$.035 & .128 & 1.000 & $<$.001 & 4/19\\
+ & 4 & QSVC-ZZ vs MLP & $-$.024 & .409 & 1.000 & .033 & 8/15\\
+ & 6 & QSVC-ZZ vs SVM-RBF & $-$.001 & .984 & 1.000 & .898 & 13/11\\
+ & 6 & QSVC-ZZ vs LR & $-$.020 & .708 & 1.000 & .248 & 10/13\\
+ & 6 & QSVC-ZZ vs MLP & $-$.021 & .652 & 1.000 & .136 & 11/12\\
+ & 6 & QSVC-ZZ vs QSVC-Z & $-$.006 & .892 & 1.000 & .884 & 9/13\\
+ & 6 & VQC vs MLP & $-$.301 & $<$.001 & .009 & $<$.001 & 0/25\\
+ & 8 & QSVC-ZZ vs SVM-RBF & $-$.064 & .236 & 1.000 & .003 & 5/20\\
+ & 8 & QSVC-ZZ vs LR & $-$.085 & .081 & .808 & $<$.001 & 3/22\\
+ & 8 & QSVC-ZZ vs MLP & $-$.074 & .162 & 1.000 & .001 & 4/19\\
+\midrule
+PTSD & 4 & QSVC-ZZ vs SVM-RBF & $-$.004 & .889 & 1.000 & .412 & 9/14\\
+ & 4 & QSVC-ZZ vs LR & $-$.008 & .788 & 1.000 & .455 & 9/12\\
+ & 4 & QSVC-ZZ vs MLP & .011 & .774 & 1.000 & .566 & 12/9\\
+ & 6 & QSVC-ZZ vs SVM-RBF & .001 & .984 & 1.000 & .808 & 11/12\\
+ & 6 & QSVC-ZZ vs LR & $-$.011 & .780 & 1.000 & .338 & 8/16\\
+ & 6 & QSVC-ZZ vs MLP & $-$.020 & .648 & 1.000 & .153 & 7/16\\
+ & 6 & QSVC-ZZ vs QSVC-Z & $-$.015 & .604 & 1.000 & .080 & 8/17\\
+ & 6 & VQC vs MLP & $-$.305 & $<$.001 & $<$.001 & $<$.001 & 0/25\\
+ & 8 & QSVC-ZZ vs SVM-RBF & $-$.015 & .696 & 1.000 & .290 & 10/14\\
+ & 8 & QSVC-ZZ vs LR & $-$.040 & .309 & 1.000 & .009 & 5/20\\
+ & 8 & QSVC-ZZ vs MLP & $-$.023 & .618 & 1.000 & .210 & 8/17\\
+\bottomrule
+\end{tabular}

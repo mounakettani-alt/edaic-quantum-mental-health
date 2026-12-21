@@ -1,0 +1,16 @@
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{DASS-42 learning curve (fixed hyperparameters from the $n=400$ inner CV; test folds exclude the 400 primary respondents). Best quantum/hybrid and best classical model by mean AUC; best F1 and balanced accuracy (BAcc) of each family; number of Holm-significant comparisons in favour of / against the quantum or hybrid model (F1, AUC, BAcc; corrected resampled $t$-test); longest mean fit time per fold (s) in each family. $k$: number of test folds.}\label{tab:qdllc}
+\begin{tabular}{llrllcccc}\toprule
+Target & $n$ & $k$ & Best quantum (AUC) & Best classical (AUC) & F1 q / c & BAcc q / c & Sig.\ better / worse & Fit s q / c\\\midrule
+Depression & 400 & 10 & QCNN 0.888 & MLP 0.892 & 0.857 / 0.850 & 0.808 / 0.801 & 0 / 0 of 45 & 4.1 / 0.2 \\
+Depression & 1{,}000 & 10 & HYB-DQC 0.881 & CL-TWIN 0.887 & 0.870 / 0.862 & 0.803 / 0.802 & 0 / 0 of 45 & 9.1 / 0.5 \\
+Depression & 2{,}000 & 10 & HYB-DQC 0.902 & LR-full 0.902 & 0.873 / 0.867 & 0.820 / 0.822 & 0 / 0 of 45 & 16.2 / 0.6 \\
+Depression & 5{,}000 & 10 & HYB-DQC 0.902 & LR-full 0.902 & 0.862 / 0.863 & 0.824 / 0.825 & 2 / 1 of 45 & 41.4 / 0.7 \\
+Depression & 21{,}881 & 5 & HYB-DQC 0.899 & MLP-full 0.902 & 0.852 / 0.858 & 0.819 / 0.819 & 3 / 1 of 27 & 267.2 / 6.6 \\
+\midrule
+Anxiety & 400 & 10 & QCNN 0.898 & LR-full 0.902 & 0.842 / 0.846 & 0.812 / 0.818 & 0 / 0 of 45 & 3.7 / 0.2 \\
+Anxiety & 1{,}000 & 10 & HYB-DQC 0.924 & MLP 0.926 & 0.880 / 0.880 & 0.840 / 0.842 & 1 / 0 of 45 & 7.7 / 0.4 \\
+Anxiety & 2{,}000 & 10 & HYB-DQC 0.924 & LR-full 0.924 & 0.873 / 0.878 & 0.839 / 0.841 & 0 / 1 of 45 & 15.5 / 0.5 \\
+Anxiety & 5{,}000 & 10 & HYB-DQC 0.915 & LR-full 0.915 & 0.867 / 0.868 & 0.829 / 0.830 & 0 / 4 of 45 & 39.3 / 0.7 \\
+Anxiety & 21{,}881 & 5 & HYB-DQC 0.918 & MLP-full 0.920 & 0.863 / 0.869 & 0.831 / 0.835 & 0 / 0 of 27 & 210.3 / 5.7 \\
+\bottomrule\end{tabular}\end{table}

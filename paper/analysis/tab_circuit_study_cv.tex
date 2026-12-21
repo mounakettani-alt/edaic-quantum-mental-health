@@ -1,0 +1,19 @@
+\begin{tabular}{llllc|cc|cc}
+\toprule
+& & & & & \multicolumn{2}{c|}{Depression} & \multicolumn{2}{c}{PTSD}\\
+Circuit & Encoding & Entanglement & Location & H layers & CV F1 & $\Delta$F1 vs RBF ($p_\mathrm{Holm}$) & CV F1 & $\Delta$F1 vs RBF ($p_\mathrm{Holm}$)\\
+\midrule
+Angle (RY), no ent. & Angle (RY) & none & - & 0 & .720 $\pm$ .077 & +0.013 (1.000) & .748 $\pm$ .057 & -0.011 (1.000)\\
+Angle + CNOT after data & Angle (RY) & CNOT linear & after data (data-independent) & 0 & .720 $\pm$ .077 & +0.013 (1.000) & .748 $\pm$ .057 & -0.011 (1.000)\\
+Angle re-upload + CNOT between & Angle re-uploading & CNOT linear & between data layers & 0 & .723 $\pm$ .073 & +0.016 (1.000) & .758 $\pm$ .059 & -0.001 (1.000)\\
+ZFeatureMap (H+P), r=2 & IQP 1st order (ZFeatureMap) & none & - & 2 & .713 $\pm$ .076 & +0.006 (1.000) & .775 $\pm$ .056 & +0.016 (1.000)\\
+ZZ linear, r=2 & IQP 2nd order (ZZFeatureMap) & ZZ linear & within data layer & 2 & .695 $\pm$ .073 & -0.012 (1.000) & .730 $\pm$ .061 & -0.029 (1.000)\\
+ZZ circular, r=2 & IQP 2nd order (ZZFeatureMap) & ZZ circular & within data layer & 2 & .702 $\pm$ .065 & -0.005 (1.000) & .739 $\pm$ .058 & -0.020 (1.000)\\
+ZZ full, r=1 & IQP 2nd order (ZZFeatureMap) & ZZ full & within data layer & 1 & .698 $\pm$ .087 & -0.009 (1.000) & .757 $\pm$ .069 & -0.002 (1.000)\\
+ZZ full, r=2 & IQP 2nd order (ZZFeatureMap) & ZZ full & within data layer & 2 & .706 $\pm$ .080 & -0.001 (1.000) & .760 $\pm$ .060 & +0.001 (1.000)\\
+Amplitude, 3 qubits & Amplitude (3 qubits) & state preparation & - & 0 & .721 $\pm$ .070 & +0.014 (1.000) & .756 $\pm$ .059 & -0.003 (1.000)\\
+Projected ZZ full, r=2 & IQP 2nd order (ZZFeatureMap) & ZZ full & within data layer & 2 & .692 $\pm$ .074 & -0.015 (1.000) & .741 $\pm$ .062 & -0.018 (1.000)\\
+SVM-RBF & classical & -- & -- & -- & .707 $\pm$ .069 & -- & .759 $\pm$ .066 & --\\
+LR & classical & -- & -- & -- & .726 $\pm$ .075 & -- & .771 $\pm$ .061 & --\\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Pre-registered follow-up on DASS-42 ($n=400$, $5\times5$ repeated CV): mean F1, AUC and balanced accuracy (BAcc) of the tuned classical models, the deep ZZ-kernel SVM (QSVC-DEEP), the tuned deep VQC (VQC-T, trained with Adam) and the selected VQC-T architecture retrained with four other optimizers. Inputs, folds and inner-CV tuning were identical for all models}\label{tab:deep}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{Depression} & \multicolumn{3}{c}{Anxiety} \\
+\cmidrule{3-5}\cmidrule{6-8}
+Model & Type$^{a}$ & F1 & AUC & BAcc & F1 & AUC & BAcc \\
+\midrule
+LR & C & .838 & .893 & .798 & .845 & .897 & .820 \\
+SVM-RBF & C & .852 & .875 & .784 & .839 & .890 & .806 \\
+MLP & C & .840 & .892 & .798 & .839 & .894 & .809 \\
+\midrule
+QSVC-DEEP & Q & .853 & .866 & .763 & .835 & .875 & .785 \\
+VQC-T (Adam) & Q & .690 & .639 & .609 & .677 & .667 & .617 \\
+\quad SGD with momentum & Q & .699 & .656 & .625 & .679 & .656 & .616 \\
+\quad L-BFGS-B & Q & .659 & .605 & .574 & .672 & .634 & .594 \\
+\quad COBYLA & Q & .675 & .634 & .584 & .663 & .643 & .604 \\
+\quad SPSA & Q & .596 & .556 & .534 & .611 & .569 & .541 \\
+\botrule
+\end{tabular*}
+\footnotetext{$^{a}$ C: classical; Q: quantum. Of the 24 pre-registered quantum-versus-classical comparisons (two quantum models $\times$ three classical models $\times$ two targets $\times$ F1 and AUC), none favoured the quantum model; all 12 VQC-T comparisons were significantly unfavourable (Holm-adjusted $p\le.007$). No optimizer differed significantly from Adam (all Holm-adjusted $p\ge.091$).}
+\end{table}

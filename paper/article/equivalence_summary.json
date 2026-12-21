@@ -1,0 +1,98 @@
+{
+ "benchmark|Depression (E-DAIC)|F1": {
+  "n": 14,
+  "eq_005": 0,
+  "eq_002": 0,
+  "median_min_margin": 0.06888332268182676
+ },
+ "benchmark|Depression (E-DAIC)|AUC": {
+  "n": 14,
+  "eq_005": 8,
+  "eq_002": 0,
+  "median_min_margin": 0.0319466703009785
+ },
+ "benchmark|PTSD (E-DAIC)|F1": {
+  "n": 14,
+  "eq_005": 0,
+  "eq_002": 0,
+  "median_min_margin": 0.064172894882361
+ },
+ "benchmark|PTSD (E-DAIC)|AUC": {
+  "n": 14,
+  "eq_005": 9,
+  "eq_002": 0,
+  "median_min_margin": 0.02731593069448903
+ },
+ "benchmark|Depression (DASS-42)|F1": {
+  "n": 13,
+  "eq_005": 13,
+  "eq_002": 0,
+  "median_min_margin": 0.026099652296567074
+ },
+ "benchmark|Depression (DASS-42)|AUC": {
+  "n": 13,
+  "eq_005": 11,
+  "eq_002": 0,
+  "median_min_margin": 0.02362385001932754
+ },
+ "benchmark|Anxiety (DASS-42)|F1": {
+  "n": 13,
+  "eq_005": 11,
+  "eq_002": 0,
+  "median_min_margin": 0.03187726460081611
+ },
+ "benchmark|Anxiety (DASS-42)|AUC": {
+  "n": 13,
+  "eq_005": 7,
+  "eq_002": 1,
+  "median_min_margin": 0.033930193513255325
+ },
+ "circuit|Depression|F1": {
+  "n": 20,
+  "eq_005": 0,
+  "eq_002": 0,
+  "median_min_margin": 0.05687044106793321
+ },
+ "circuit|Depression|AUC": {
+  "n": 20,
+  "eq_005": 9,
+  "eq_002": 1,
+  "median_min_margin": 0.03936893271574744
+ },
+ "circuit|PTSD|F1": {
+  "n": 20,
+  "eq_005": 0,
+  "eq_002": 0,
+  "median_min_margin": 0.06883065138316012
+ },
+ "circuit|PTSD|AUC": {
+  "n": 20,
+  "eq_005": 10,
+  "eq_002": 0,
+  "median_min_margin": 0.0360017995341108
+ },
+ "benchmark|all|F1": {
+  "n": 54,
+  "eq_005": 24,
+  "eq_002": 0,
+  "median_min_margin": 0.047039755367858024
+ },
+ "benchmark|all|AUC": {
+  "n": 54,
+  "eq_005": 35,
+  "eq_002": 1,
+  "median_min_margin": 0.0275189584026028
+ },
+ "circuit|all|F1": {
+  "n": 40,
+  "eq_005": 0,
+  "eq_002": 0,
+  "median_min_margin": 0.06676781545649466
+ },
+ "circuit|all|AUC": {
+  "n": 40,
+  "eq_005": 19,
+  "eq_002": 1,
+  "median_min_margin": 0.0366330596793306
+ }
+}

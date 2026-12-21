@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{Circuit-design study on E-DAIC ($k=6$; $5\times5$ repeated CV): mean F1 and paired $\Delta$F1 versus SVM-RBF. All Holm-adjusted $p=1.000$}
+\label{tab:circuits}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lllcccc}
+\toprule
+ & & & \multicolumn{2}{c}{Depression} & \multicolumn{2}{c}{PTSD} \\
+\cmidrule{4-5}\cmidrule{6-7}
+Circuit & Entanglement & Location & F1 & $\Delta$F1 & F1 & $\Delta$F1 \\
+\midrule
+Angle ($R_Y$) & none & -- & .720 & $+0.013$ & .748 & $-0.011$ \\
+Angle + CNOT & CNOT linear & after data & .720 & $+0.013$ & .748 & $-0.011$ \\
+Re-upload + CNOT & CNOT linear & between layers & .723 & $+0.016$ & .758 & $-0.001$ \\
+\texttt{ZFeatureMap}, $r=2$ & none & -- & .713 & $+0.006$ & .775 & $+0.016$ \\
+ZZ linear, $r=2$ & ZZ linear & within layer & .695 & $-0.012$ & .730 & $-0.029$ \\
+ZZ circular, $r=2$ & ZZ circular & within layer & .702 & $-0.005$ & .739 & $-0.020$ \\
+ZZ full, $r=1$ & ZZ full & within layer & .698 & $-0.009$ & .757 & $-0.002$ \\
+ZZ full, $r=2$ & ZZ full & within layer & .706 & $-0.001$ & .760 & $+0.001$ \\
+Amplitude (3 q.) & state prep. & -- & .721 & $+0.014$ & .756 & $-0.003$ \\
+Projected ZZ full & ZZ full & within layer & .692 & $-0.015$ & .741 & $-0.018$ \\
+\midrule
+SVM-RBF & classical & & .707 & -- & .759 & -- \\
+LR & classical & & .726 & -- & .771 & -- \\
+\botrule
+\end{tabular*}
+\end{table}

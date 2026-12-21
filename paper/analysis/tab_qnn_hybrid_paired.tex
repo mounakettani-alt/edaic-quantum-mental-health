@@ -1,0 +1,21 @@
+\begin{table}[t]\centering\caption{Paired 5$\times$5-CV comparisons on F1: mean difference (quantum/hybrid minus reference), Holm-adjusted corrected resampled $t$-test $p$ (family of comparisons within data set), and folds won/lost. Bold = Holm $p<.05$. AUC comparisons are in the supplementary CSV and Fig.~\ref{fig:qdlforest}.}\label{tab:qdlpaired}\scriptsize\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrcrrcrrcrrc}\toprule
+Comparison & \multicolumn{3}{c}{E-DAIC dep.} & \multicolumn{3}{c}{E-DAIC PTSD} & \multicolumn{3}{c}{DASS dep.} & \multicolumn{3}{c}{DASS anx.}\\
+ & $\Delta$F1 & $p_{\mathrm{Holm}}$ & W/L & $\Delta$F1 & $p_{\mathrm{Holm}}$ & W/L & $\Delta$F1 & $p_{\mathrm{Holm}}$ & W/L & $\Delta$F1 & $p_{\mathrm{Holm}}$ & W/L\\\midrule
+QNN-RU vs LR & -0.005 & 1.000 & 12/9 & +0.005 & 1.000 & 13/9 & +0.001 & 1.000 & 15/10 & -0.008 & 1.000 & 9/13 \\
+QNN-RU vs SVM-RBF & +0.014 & 1.000 & 15/8 & +0.017 & 1.000 & 14/10 & -0.013 & 1.000 & 7/18 & -0.002 & 1.000 & 9/12 \\
+QNN-RU vs MLP & -0.006 & 1.000 & 6/11 & -0.005 & 1.000 & 9/10 & -0.001 & 1.000 & 13/11 & -0.003 & 1.000 & 11/14 \\
+QCNN vs LR & +0.002 & 1.000 & 11/10 & +0.005 & 1.000 & 11/10 & -0.003 & 1.000 & 9/13 & -0.004 & 1.000 & 8/15 \\
+QCNN vs SVM-RBF & +0.021 & 1.000 & 16/7 & +0.017 & 1.000 & 15/6 & -0.017 & 1.000 & 6/18 & +0.002 & 1.000 & 10/13 \\
+QCNN vs MLP & +0.001 & 1.000 & 9/9 & -0.004 & 1.000 & 8/12 & -0.005 & 1.000 & 10/13 & +0.002 & 1.000 & 10/15 \\
+HYB-DQC vs CL-TWIN & +0.014 & 1.000 & 13/12 & +0.036 & 1.000 & 19/5 & +0.005 & 1.000 & 14/10 & -0.013 & 1.000 & 10/14 \\
+HYB-DQC vs LR-full & -0.002 & 1.000 & 13/11 & +0.020 & 1.000 & 17/7 & +0.003 & 1.000 & 12/8 & -0.006 & 1.000 & 10/14 \\
+HYB-DQC vs MLP-full & +0.003 & 1.000 & 11/12 & +0.034 & 1.000 & 17/6 & -0.003 & 1.000 & 9/10 & -0.006 & 1.000 & 9/15 \\
+HYB-KER vs SVM-RBF & +0.006 & 1.000 & 14/9 & -0.021 & 1.000 & 7/17 & +0.005 & 1.000 & 12/10 & +0.002 & 1.000 & 10/14 \\
+HYB-KER vs LR & -0.013 & 1.000 & 10/15 & -0.033 & 1.000 & 6/18 & +0.019 & 1.000 & 16/9 & -0.004 & 1.000 & 9/15 \\
+HYB-KER vs QSVC-ZZ & +0.007 & 1.000 & 11/12 & -0.022 & 1.000 & 8/16 & +0.022 & 1.000 & 21/3 & +0.016 & 1.000 & 14/10 \\
+QSVC-ZZ vs SVM-RBF & -0.001 & 1.000 & 13/11 & +0.001 & 1.000 & 11/12 & -0.016 & 1.000 & 6/17 & -0.014 & 1.000 & 7/18 \\
+QSVC-ZZ vs LR & -0.020 & 1.000 & 10/13 & -0.011 & 1.000 & 8/16 & -0.002 & 1.000 & 13/12 & -0.020 & 1.000 & 9/16 \\
+VQC vs MLP & \textbf{-0.301} & \textbf{.012} & 0/25 & \textbf{-0.305} & \textbf{$<$.001} & 0/25 & -- & -- & -- & -- & -- & -- \\
+QNN-RU vs VQC & \textbf{+0.296} & \textbf{.009} & 25/0 & \textbf{+0.300} & \textbf{.001} & 25/0 & -- & -- & -- & -- & -- & -- \\
+\bottomrule\end{tabular}}\end{table}

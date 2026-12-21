@@ -1,0 +1,6 @@
+\begin{table}[t]\centering\caption{Verification of the exact simulator against Qiskit 1.2.4 (random angles, 5 inputs) and of adjoint gradients against central finite differences ($h=10^{-6}$). After training, the held-out models re-simulated in Qiskit differed by at most HYB-DQC 4.0e-16, QCNN 3.3e-16, QNN-RU 2.8e-16.}\label{tab:qdlverify}\scriptsize
+\begin{tabular}{lrrrcccc}\toprule Circuit & params & CNOT & depth & $|\psi-\psi_{\mathrm{Qiskit}}|_\infty$ & $|\langle Z\rangle$ err$|$ & $\nabla_w$ err & $\nabla_x$ err\\\midrule
+reupload L2 & 24 & 12 & 18 & 2.5e-16 & 2.2e-16 & 4.7e-10 & 1.9e-10\\
+qcnn & 42 & 21 & 24 & 2.2e-16 & 2.8e-16 & 8.8e-10 & 9.4e-10\\
+dressed L2 & 24 & 12 & 17 & 1.9e-16 & 3.1e-16 & 1.3e-09 & 5.2e-10\\
+\bottomrule\end{tabular}\end{table}

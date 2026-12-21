@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{Feature reduction and qubit count on E-DAIC ($5\times5$ repeated CV, mean F1). $\bar K_{ZZ}$: mean off-diagonal ZZ-kernel value at $b=0.1$ on the depression training split (lower = more concentrated). No QSVC-ZZ comparison was significant (all Holm $p\ge.749$)}\label{tab:kscan}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lccccccccc}
+\toprule
+ & & \multicolumn{4}{c}{Depression} & \multicolumn{4}{c}{PTSD} \\
+\cmidrule{3-6}\cmidrule{7-10}
+Input & $\bar K_{ZZ}$ & QSVC-ZZ & SVM-RBF & LR & MLP & QSVC-ZZ & SVM-RBF & LR & MLP \\
+\midrule
+PCA, $k=4$ & .514 & .692 & .710 & .727 & .716 & .764 & .768 & .772 & .753 \\
+PCA, $k=6$ & .222 & .706 & .707 & .726 & .727 & .760 & .759 & .771 & .780 \\
+PCA, $k=8$ & .097 & .639 & .703 & .725 & .714 & .735 & .750 & .775 & .758 \\
+All features$^{a}$ & -- & -- & -- & .714 & .709 & -- & -- & .774 & .760 \\
+\botrule
+\end{tabular*}
+\footnotetext{$^{a}$ The all-features row gives LR-full and MLP-full (Table~\ref{tab:benchmark}).}
+\end{table}

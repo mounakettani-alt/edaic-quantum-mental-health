@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Equivalence tests (TOST, Nadeau--Bengio corrected $t$, Holm-adjusted within the families of the difference tests): number of quantum-versus-classical comparisons shown to be equivalent within $\pm0.05$ and $\pm0.02$, and the median smallest margin at which equivalence would hold}
+\label{tab:equiv}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{F1} & \multicolumn{3}{c}{AUC} \\
+\cmidrule{3-5}\cmidrule{6-8}
+Study & Target & $\pm0.05$ & $\pm0.02$ & Median margin & $\pm0.05$ & $\pm0.02$ & Median margin \\
+\midrule
+Benchmark & E-DAIC depression & 0/14 & 0/14 & .069 & 8/14 & 0/14 & .032 \\
+ & E-DAIC PTSD & 0/14 & 0/14 & .064 & 9/14 & 0/14 & .027 \\
+ & DASS-42 depression & 13/13 & 0/13 & .026 & 11/13 & 0/13 & .024 \\
+ & DASS-42 anxiety & 11/13 & 0/13 & .032 & 7/13 & 1/13 & .034 \\
+ & All targets & 24/54 & 0/54 & .047 & 35/54 & 1/54 & .028 \\
+\midrule
+Circuit study & E-DAIC depression & 0/20 & 0/20 & .057 & 9/20 & 1/20 & .039 \\
+ & E-DAIC PTSD & 0/20 & 0/20 & .069 & 10/20 & 0/20 & .036 \\
+ & All targets & 0/40 & 0/40 & .067 & 19/40 & 1/40 & .037 \\
+\botrule
+\end{tabular*}
+\end{table}

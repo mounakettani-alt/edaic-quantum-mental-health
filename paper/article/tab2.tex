@@ -1,0 +1,27 @@
+\begin{table}[t]
+\caption{Benchmark of quantum/hybrid (Q/H) and classical (C) models, $5\times5$ repeated CV: mean F1 / mean AUC. The VQC was run on E-DAIC only. No Q/H model was significantly better than its classical references (0/108; Holm-adjusted corrected $t$-tests)}
+\label{tab:benchmark}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccccccc}
+\toprule
+ & & \multicolumn{2}{c}{E-DAIC depression} & \multicolumn{2}{c}{E-DAIC PTSD} & \multicolumn{2}{c}{DASS depression} & \multicolumn{2}{c}{DASS anxiety} \\
+\cmidrule{3-4}\cmidrule{5-6}\cmidrule{7-8}\cmidrule{9-10}
+Model & Type & F1$^{a}$ & AUC & F1 & AUC & F1 & AUC & F1 & AUC \\
+\midrule
+QNN-RU & Q/H & .721 & .923 & .776 & .918 & .839 & .882 & .837 & .886 \\
+QCNN & Q/H & .728 & .927 & .776 & .925 & .835 & .889 & .841 & .898 \\
+HYB-DQC & Q/H & .712 & .909 & .794 & .928 & .832 & .874 & .835 & .886 \\
+HYB-KER & Q/H & .713 & .917 & .738 & .912 & .857 & .880 & .841 & .878 \\
+QSVC-ZZ & Q/H & .706 & .888 & .760 & .905 & .835 & .852 & .825 & .858 \\
+QSVC-Z & Q/H & .713 & .918 & .775 & .916 & .843 & .885 & .842 & .894 \\
+VQC & Q/H & .426 & .627 & .475 & .632 & -- & -- & -- & -- \\
+\midrule
+CL-TWIN & C & .698 & .922 & .757 & .907 & .827 & .879 & .848 & .898 \\
+LR-full & C & .714 & .925 & .774 & .913 & .829 & .879 & .841 & .905 \\
+MLP-full & C & .709 & .912 & .760 & .912 & .835 & .868 & .841 & .898 \\
+LR & C & .726 & .929 & .771 & .919 & .838 & .893 & .845 & .897 \\
+SVM-RBF & C & .707 & .920 & .759 & .919 & .852 & .875 & .839 & .890 \\
+MLP & C & .727 & .927 & .780 & .917 & .840 & .892 & .839 & .894 \\
+\botrule
+\end{tabular*}
+\footnotetext{$^{a}$ F1 of a classifier labelling every case positive: E-DAIC depression .387, PTSD .481; DASS depression .792, anxiety .773.}
+\end{table}
