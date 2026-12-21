@@ -1,0 +1,74 @@
+{
+ "n": 275,
+ "depression_positives": 66,
+ "ptsd_positives": 87,
+ "gender_counts": {
+  "male": 169,
+  "female": 105,
+  "unknown": 1
+ },
+ "missing_by_column": {
+  "PTSD_severity": 2
+ },
+ "missing_items": 0,
+ "phq8_sum_equals_severity": true,
+ "dep_negatives_with_phq8_10_16": 20,
+ "pcl44_negatives_at_or_above": 12,
+ "pcl44_positives_below": 8,
+ "best_pcl_cutoff_item_sum": {
+  "cutoff": 43,
+  "errors": 17
+ },
+ "best_pcl_cutoff_severity_column": {
+  "cutoff": 43,
+  "errors": 18
+ },
+ "label_dep_phq8_ge10": {
+  "positives": 86,
+  "agreement": 0.9272727272727272,
+  "kappa": 0.819364161849711,
+  "corpus_pos_to_neg": 0,
+  "corpus_neg_to_pos": 20
+ },
+ "label_ptsd_pcl_ge44": {
+  "positives": 91,
+  "agreement": 0.9272727272727272,
+  "kappa": 0.8339171397511776,
+  "corpus_pos_to_neg": 8,
+  "corpus_neg_to_pos": 12
+ },
+ "label_ptsd_dsm_iv_rule": {
+  "positives": 87,
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "corpus_pos_to_neg": 0,
+  "corpus_neg_to_pos": 0
+ },
+ "n_duplicate_groups": 2,
+ "duplicate_group_sizes": [
+  2,
+  2
+ ],
+ "seed42_sides_depression": [
+  [
+   "train",
+   "train"
+  ],
+  [
+   "train",
+   "train"
+  ]
+ ],
+ "straddle_rate_1000_splits_depression": 0.547,
+ "seed42_sides_ptsd": [
+  [
+   "train",
+   "train"
+  ],
+  [
+   "train",
+   "train"
+  ]
+ ],
+ "straddle_rate_1000_splits_ptsd": 0.542
+}

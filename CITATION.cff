@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Reproduction code for: Quantum machine learning for cross-disorder prediction of depression, PTSD and anxiety: a leakage-controlled benchmark against tuned classical models"
+authors:
+  - family-names: Kettani
+    given-names: Mouna
+    email: Mouna.kettani@usmba.ac.ma
+    affiliation: "Signals, Systems and Components Laboratory, FST, Sidi Mohamed Ben Abdellah University, Fes, Morocco"
+  - family-names: Abbou
+    given-names: Fouad
+    email: f.abbou@aui.ma
+    affiliation: "School of Science and Engineering, Al Akhawayn University, Ifrane, Morocco"
+  - family-names: Abdi
+    given-names: Farid
+    email: farid.abdi@usmba.ac.ma
+    affiliation: "Signals, Systems and Components Laboratory, FST, Sidi Mohamed Ben Abdellah University, Fes, Morocco"
+version: "1.0.0"
+date-released: "2026-12-20"   # change to the date of the v1.0.0 release
+license: MIT
+# repository-code: "https://github.com/<your-github-username>/edaic-quantum-mental-health"   # uncomment after creating the repository
+# doi: "10.5281/zenodo.XXXXXXX"   # uncomment and fill in after the first Zenodo release

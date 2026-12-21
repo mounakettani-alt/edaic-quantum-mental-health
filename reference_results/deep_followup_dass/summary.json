@@ -1,0 +1,41 @@
+{
+ "n_comparisons": 24,
+ "n_quantum_better": 0,
+ "n_quantum_worse": 12,
+ "n_quantum_better_global_holm": 0,
+ "n_equivalent_005": 10,
+ "largest_positive_diff": {
+  "dataset": "Depression (DASS-42)",
+  "metric": "F1",
+  "model": "QSVC-DEEP",
+  "reference": "LR",
+  "mean_diff": 0.015342696921917476,
+  "p_holm": 0.8493244941931974
+ },
+ "best_by_dataset": {
+  "Depression (DASS-42)": {
+   "best_quantum_F1": 0.852923622236334,
+   "best_classical_F1": 0.8515991265399018
+  },
+  "Anxiety (DASS-42)": {
+   "best_quantum_F1": 0.8352924378410067,
+   "best_classical_F1": 0.8448408207368812
+  }
+ },
+ "article_untuned_VQC": {
+  "Depression (E-DAIC)": {
+   "F1": 0.426,
+   "AUC": 0.627
+  },
+  "PTSD (E-DAIC)": {
+   "F1": 0.475,
+   "AUC": 0.632
+  }
+ },
+ "optimizers": {
+  "n_vs_classical": 60,
+  "n_optimizer_vqc_better_than_classical": 0,
+  "n_optimizer_vqc_worse_than_classical": 60,
+  "n_optimizer_differs_from_adam": 0
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "_comment": "Licensed E-DAIC label file (detailed_lables.csv, 275 participants). Override the path with the EDAIC_DATA environment variable.",
+  "data_file": "data/detailed_lables.csv",
+  "id_col": "Participant",
+  "phq8_items": [
+    "PHQ8_1_NoInterest",
+    "PHQ8_2_Depressed",
+    "PHQ8_3_Sleep",
+    "PHQ8_4_Tired",
+    "PHQ8_5_Appetite",
+    "PHQ8_6_Failure",
+    "PHQ8_7_Concentration",
+    "PHQ8_8_Psychomotor"
+  ],
+  "pcl_items": [
+    "PCL-C_1_Memories",
+    "PCL-C_2_Dreams",
+    "PCL-C_3_Reliving",
+    "PCL-C_4_Upset",
+    "PCL-C_5_Physical",
+    "PCL-C_6_ThoughtAvoidance",
+    "PCL-C_7_ActivityAvoidance",
+    "PCL-C_8_TroubleRemembering",
+    "PCL-C_9_NoInterest",
+    "PCL-C_10_FeelDistant",
+    "PCL-C_11_FeelNumb",
+    "PCL-C_12_Future_Cut_Short",
+    "PCL-C_13_Sleep",
+    "PCL-C_14_Irritability",
+    "PCL-C_15_Concentration",
+    "PCL-C_16_HyperAlert",
+    "PCL-C_17_Jumpy"
+  ],
+  "age_col": "age",
+  "gender_col": "gender",
+  "dep_label_col": "Depression_label",
+  "ptsd_label_col": "PTSD_label",
+  "seeds": {
+    "split": 42,
+    "cv": 2026,
+    "smote": 7,
+    "model": 13,
+    "search": 99
+  },
+  "test_size": 0.2,
+  "repeats": 5,
+  "folds": 5,
+  "n_search": 20,
+  "rfecv_trees": 100,
+  "out": "results_edaic"
+}

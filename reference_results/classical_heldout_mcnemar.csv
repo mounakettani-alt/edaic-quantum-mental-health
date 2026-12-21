@@ -1,0 +1,7 @@
+Target,Comparison,RF right / other wrong,RF wrong / other right,Exact McNemar p
+Depression,RF vs LR,2,3,1.0
+Depression,RF vs SVM,1,5,0.219
+Depression,RF vs MLP,4,6,0.754
+PTSD,RF vs LR,2,1,1.0
+PTSD,RF vs SVM,2,1,1.0
+PTSD,RF vs MLP,3,3,1.0

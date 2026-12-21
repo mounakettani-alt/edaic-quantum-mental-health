@@ -1,0 +1,62 @@
+{
+  "_comment": "SMOKE TEST ONLY (synthetic data): 1x3 CV",
+  "data_file": "data/edaic_items.csv",
+  "id_col": "Participant_ID",
+  "phq8_items": [
+    "PHQ8_1",
+    "PHQ8_2",
+    "PHQ8_3",
+    "PHQ8_4",
+    "PHQ8_5",
+    "PHQ8_6",
+    "PHQ8_7",
+    "PHQ8_8"
+  ],
+  "pcl_items": [
+    "PCL_1",
+    "PCL_2",
+    "PCL_3",
+    "PCL_4",
+    "PCL_5",
+    "PCL_6",
+    "PCL_7",
+    "PCL_8",
+    "PCL_9",
+    "PCL_10",
+    "PCL_11",
+    "PCL_12",
+    "PCL_13",
+    "PCL_14",
+    "PCL_15",
+    "PCL_16",
+    "PCL_17"
+  ],
+  "age_col": "age",
+  "gender_col": "gender",
+  "dep_label_col": "PHQ_Binary",
+  "ptsd_label_col": "PCL-C (PTSD)",
+  "seeds": {
+    "split": 42,
+    "cv": 2026,
+    "smote": 7,
+    "model": 13,
+    "search": 99
+  },
+  "test_size": 0.2,
+  "repeats": 1,
+  "folds": 3,
+  "n_search": 20,
+  "rfecv_trees": 100,
+  "fixed_hparams": {
+    "SVM_original": {
+      "kernel": "rbf",
+      "gamma": 1.0,
+      "C": 1000.0
+    },
+    "SVM_leakfree": {
+      "kernel": "rbf",
+      "gamma": "scale",
+      "C": 0.0046
+    }
+  }
+}

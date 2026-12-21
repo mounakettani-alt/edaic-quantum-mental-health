@@ -1,0 +1,47 @@
+{
+ "target": "corpus_dep",
+ "part": "final",
+ "n_train": 220,
+ "n_test": 55,
+ "python": "3.10.12",
+ "cpu": "x86_64",
+ "n_train_after_smote": 334,
+ "models": {
+  "LR": {
+   "params": "{'class_weight': None, 'C': 0.02395026619987486}",
+   "fit_wall_s_median": 0.0011937120070797391,
+   "fit_wall_s_min": 0.001168281989521347,
+   "fit_wall_s_max": 0.0017600339924683794,
+   "fit_cpu_s_median": 0.001194404999999954,
+   "predict_ms_median": 0.08016549691092223,
+   "reps": 10
+  },
+  "RF": {
+   "params": "{'min_samples_leaf': 10, 'max_features': 0.5, 'max_depth': 3}",
+   "fit_wall_s_median": 0.0831049965127022,
+   "fit_wall_s_min": 0.08296440099366009,
+   "fit_wall_s_max": 0.08354598299774807,
+   "fit_cpu_s_median": 0.08308855000000004,
+   "predict_ms_median": 1.8881090072682127,
+   "reps": 10
+  },
+  "SVM": {
+   "params": "{'kernel': 'rbf', 'gamma': 0.1, 'C': 3.4551072945922217}",
+   "fit_wall_s_median": 0.0016919789995881729,
+   "fit_wall_s_min": 0.0016776729898992926,
+   "fit_wall_s_max": 0.0019443240016698837,
+   "fit_cpu_s_median": 0.0016927949999999692,
+   "predict_ms_median": 0.3551754998625256,
+   "reps": 10
+  },
+  "MLP": {
+   "params": "{'hidden_layer_sizes': (32, 16), 'alpha': 0.04832930238571752}",
+   "fit_wall_s_median": 0.14989767949737143,
+   "fit_wall_s_min": 0.1488533270021435,
+   "fit_wall_s_max": 0.1518711630051257,
+   "fit_cpu_s_median": 0.1498915150000001,
+   "predict_ms_median": 0.15955549315549433,
+   "reps": 10
+  }
+ }
+}

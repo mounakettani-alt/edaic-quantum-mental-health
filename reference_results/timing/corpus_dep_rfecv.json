@@ -1,0 +1,12 @@
+{
+ "target": "corpus_dep",
+ "part": "rfecv",
+ "n_train": 220,
+ "n_test": 55,
+ "python": "3.10.12",
+ "cpu": "x86_64",
+ "rfecv_wall_s": 9.31461336099892,
+ "rfecv_cpu_s": 9.314201898,
+ "n_candidates": 26,
+ "n_selected": 23
+}

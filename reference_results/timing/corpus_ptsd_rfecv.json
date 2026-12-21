@@ -1,0 +1,12 @@
+{
+ "target": "corpus_ptsd",
+ "part": "rfecv",
+ "n_train": 220,
+ "n_test": 55,
+ "python": "3.10.12",
+ "cpu": "x86_64",
+ "rfecv_wall_s": 6.058393074999913,
+ "rfecv_cpu_s": 6.057733869,
+ "n_candidates": 17,
+ "n_selected": 16
+}

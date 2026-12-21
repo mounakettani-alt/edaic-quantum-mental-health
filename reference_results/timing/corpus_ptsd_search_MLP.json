@@ -1,0 +1,16 @@
+{
+ "target": "corpus_ptsd",
+ "part": "search",
+ "n_train": 220,
+ "n_test": 55,
+ "python": "3.10.12",
+ "cpu": "x86_64",
+ "n_train_after_smote": 300,
+ "models": {
+  "MLP": {
+   "search_wall_s": 30.324393243994564,
+   "search_cpu_s": 30.302882852000003,
+   "fits": 100
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "target": "corpus_dep",
+ "part": "search",
+ "n_train": 220,
+ "n_test": 55,
+ "python": "3.10.12",
+ "cpu": "x86_64",
+ "n_train_after_smote": 334,
+ "models": {
+  "RF": {
+   "search_wall_s": 8.939916128001641,
+   "search_cpu_s": 8.939255948000001,
+   "fits": 100
+  }
+ }
+}

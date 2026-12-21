@@ -1,0 +1,15 @@
+{
+ "recorded_utc": "2026-12-20T18:25:05Z",
+ "note": "Recorded before any deep_vqc result was computed on real data (DASS-42 part run in the Claude workspace).",
+ "sha256": {
+  "PREREGISTRATION_deep_vqc.md": "393092efeb4835091a39490ec861895ce2fddf50500ceb2e5f3b87ceca625dbb",
+  "src/deep_vqc.py": "e402cd140dc36fe14170f60517cc479fa4df9bc14bc754ee4d2ed4876a746005",
+  "src/deep_vqc_aggregate.py": "33721d931d318f4b5eed60fbaf7684567a166aa0dfd65b43961328d9a2a05728",
+  "src/qnn_hybrid_benchmark.py": "ed9f52f4aa841d32e97abc42d3b3e731b041913c78f493265d83a7187029fca7",
+  "src/quantum_kernel_engine.py": "450fc3cac6248583b101838f044da5856d611926386f2fe9fa0b82932875876b",
+  "src/statevector_simulator.py": "3836a9c18cd1dc4350b9af5a7998f3ed2361e238e5b4c091ee9f1a45be9608c4",
+  "src/experiment_engine.py": "640b1926bcdf45c54c6e449b978c48db872d9a07abe1e7a251aec72060e5028c",
+  "src/dass_data.py": "660150aa8b07d3a374490f7df06a662f5711a2ccb19644224f4b44954492f3f7",
+  "data/dass/data.csv": "f1fa8d6508499e9e0ac32efaf08a4e5540729f9529734a3c5e804f6aec1a2d47"
+ }
+}

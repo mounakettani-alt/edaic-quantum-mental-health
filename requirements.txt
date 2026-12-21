@@ -1,0 +1,17 @@
+# Versions used for the paper (Python 3.10.12)
+numpy==1.26.4
+scipy==1.14.1
+pandas>=2.0,<3
+tabulate==0.9.0          # pandas DataFrame.to_markdown (aggregate tables)
+scikit-learn==1.5.2
+imbalanced-learn==0.12.4
+matplotlib>=3.7
+# Classical-vs-quantum benchmark (exact statevector simulation; no IBM account or hardware needed)
+qiskit==1.2.4
+qiskit-machine-learning==0.8.2
+rustworkx==0.15.1
+symengine==0.13.0
+dill==0.3.9
+stevedore==5.3.0
+sympy>=1.12
+pylatexenc==2.10
