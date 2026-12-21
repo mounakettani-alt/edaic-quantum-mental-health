@@ -17,5 +17,5 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-20"   # change to the date of the v1.0.0 release
 license: MIT
-# repository-code: "https://github.com/<your-github-username>/edaic-quantum-mental-health"   # uncomment after creating the repository
+repository-code: "https://github.com/mounakettani-alt/edaic-quantum-mental-health"
 # doi: "10.5281/zenodo.XXXXXXX"   # uncomment and fill in after the first Zenodo release

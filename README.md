@@ -11,7 +11,7 @@ All quantum circuits are simulated exactly (statevectors) with Qiskit 1.2.4 on a
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-github-username>/edaic-quantum-mental-health.git
+git clone https://github.com/mounakettani-alt/edaic-quantum-mental-health.git
 cd edaic-quantum-mental-health
 python3.10 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
